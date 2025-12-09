@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+*.env
+.env.*
+
+# Databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / UI project
+salary-backdoor-ui/node_modules/
+salary-backdoor-ui/.env
+salary-backdoor-ui/.env.local
+salary-backdoor-ui/.next/
+salary-backdoor-ui/dist/
+salary-backdoor-ui/build/
+
+# OS junk
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*~
